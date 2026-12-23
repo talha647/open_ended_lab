@@ -1,0 +1,10 @@
+Stop
+Speed Limit
+No Entry
+No Parking
+Pedestrian Crossing
+Yield
+Traffic Signal
+Turn Left
+Turn Right
+Road Work

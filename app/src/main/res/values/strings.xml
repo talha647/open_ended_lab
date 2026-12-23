@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Traffic Sign Classifier</string>
+    <string name="app_subtitle">Smart Traffic Sign Recognition</string>
+
+    <!-- Login & SignUp -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to classify traffic signs using AI</string>
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Register to start using AI Classifier</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_username">Email or Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Log In</string>
+    <string name="err_empty_fields">Please enter both email/username and password</string>
+    <string name="err_signup_fields">Please fill in all registration fields</string>
+    <string name="err_password_match">Passwords do not match</string>
+
+    <!-- Home -->
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="home_subtitle">Select your feature below to analyze traffic signs using artificial intelligence.</string>
+    <string name="feature_title">🚦 Traffic Sign Classifier</string>
+    <string name="feature_desc">Upload or capture an image of a traffic sign for real-time AI classification.</string>
+    <string name="btn_open_classifier">Start Classification</string>
+    <string name="how_it_works">How it works</string>
+    <string name="step1">1. Select image from Gallery or take photo with Camera.</string>
+    <string name="step2">2. Tap Classify Traffic Sign to run TensorFlow Lite inference.</string>
+    <string name="step3">3. View predicted sign category and confidence percentage.</string>
+    <string name="logout">Logout</string>
+
+    <!-- Traffic Sign Classifier -->
+    <string name="classifier_title">Traffic Sign Classification</string>
+    <string name="preview_hint">Select or capture a traffic sign image</string>
+    <string name="select_image">Select Image</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="classify_sign">Classify Traffic Sign</string>
+    <string name="result_header">🚦 Traffic Sign Result</string>
+    <string name="detected_sign">Detected Sign: %1$s</string>
+    <string name="confidence_score">Confidence: %1$.1f%%</string>
+    <string name="low_confidence_msg">Traffic sign could not be recognized. Please try another image.</string>
+
+    <string name="classify_another">Classify Another Image</string>
+    <string name="err_no_image">Please select or capture an image first</string>
+    <string name="err_camera_permission">Camera permission is required to capture photos</string>
+    <string name="err_model_load">Failed to load TensorFlow Lite model</string>
+</resources>
